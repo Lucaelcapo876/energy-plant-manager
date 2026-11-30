@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 717.0 970" width="717.0" height="970" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#000000">
+<rect x="0" y="0" width="717.0" height="970" fill="#ffffff"/>
+<defs><marker id="tri" viewBox="0 0 14 12" markerWidth="14" markerHeight="12" refX="13" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M1,1 L13,6 L1,11 z" fill="#ffffff" stroke="#000000" stroke-width="1.2"/></marker><marker id="arr" viewBox="0 0 12 12" markerWidth="12" markerHeight="12" refX="1" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M11,1 L1,6 L11,11" fill="none" stroke="#000000" stroke-width="1.2"/></marker><marker id="diam" viewBox="0 0 16 10" markerWidth="16" markerHeight="10" refX="0" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,5 L7,0.5 L14,5 L7,9.5 z" fill="#ffffff" stroke="#000000" stroke-width="1.2"/></marker></defs>
+<path d="M 260.6 226 L 460.1 226" fill="none" stroke="#000000" stroke-width="1.2"/>
+<path d="M 355.9 226 L 355.9 206" fill="none" stroke="#000000" stroke-width="1.2" marker-end="url(#tri)"/>
+<path d="M 260.6 226 L 260.6 242" fill="none" stroke="#000000" stroke-width="1.2"/>
+<path d="M 460.1 226 L 460.1 242" fill="none" stroke="#000000" stroke-width="1.2"/>
+<path d="M 156.5 308 L 533.4 308" fill="none" stroke="#000000" stroke-width="1.2"/>
+<path d="M 260.6 308 L 260.6 288" fill="none" stroke="#000000" stroke-width="1.2" marker-end="url(#tri)"/>
+<path d="M 156.5 308 L 156.5 324" fill="none" stroke="#000000" stroke-width="1.2"/>
+<path d="M 333.9 308 L 333.9 324" fill="none" stroke="#000000" stroke-width="1.2"/>
+<path d="M 533.4 308 L 533.4 324" fill="none" stroke="#000000" stroke-width="1.2"/>
+<path d="M 278.3 526 L 495.4 526" fill="none" stroke="#000000" stroke-width="1.2"/>
+<path d="M 382.5 526 L 382.5 506" fill="none" stroke="#000000" stroke-width="1.2" marker-end="url(#tri)"/>
+<path d="M 278.3 526 L 278.3 542" fill="none" stroke="#000000" stroke-width="1.2"/>
+<path d="M 495.4 526 L 495.4 542" fill="none" stroke="#000000" stroke-width="1.2"/>
+<path d="M 165.3 608 L 577.6 608" fill="none" stroke="#000000" stroke-width="1.2"/>
+<path d="M 278.3 608 L 278.3 588" fill="none" stroke="#000000" stroke-width="1.2" marker-end="url(#tri)"/>
+<path d="M 165.3 608 L 165.3 624" fill="none" stroke="#000000" stroke-width="1.2"/>
+<path d="M 360.4 608 L 360.4 624" fill="none" stroke="#000000" stroke-width="1.2"/>
+<path d="M 577.6 608 L 577.6 624" fill="none" stroke="#000000" stroke-width="1.2"/>
+<path d="M 418.0 86.0 L 468.0 86.0" fill="none" stroke="#000000" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#tri)"/>
+<path d="M 355.9 102 L 355.9 160" fill="none" stroke="#000000" stroke-width="1.2" marker-start="url(#diam)"/>
+<path d="M 293.8 74 L 20.0 74 L 20.0 483.0 L 289.6 483.0" fill="none" stroke="#000000" stroke-width="1.2" marker-start="url(#diam)"/>
+<path d="M 293.8 86.0 L 40.0 86.0 L 40.0 763.0 L 90 763.0" fill="none" stroke="#000000" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#arr)"/>
+<path d="M 293.8 98 L 60.0 98 L 60.0 789.0 L 240 789.0" fill="none" stroke="#000000" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#arr)"/>
+<text x="365.9" y="118" text-anchor="start" font-size="10">1</text>
+<text x="366.9" y="138" text-anchor="start" font-size="10">plantas</text>
+<text x="366.9" y="152" text-anchor="start" font-size="10">0..*</text>
+<text x="279.8" y="68" text-anchor="end" font-size="10">1</text>
+<text x="278.6" y="477.0" text-anchor="end" font-size="10">monitoreos</text>
+<text x="278.6" y="495.0" text-anchor="end" font-size="10">0..*</text>
+<rect x="240" y="712" width="287.7" height="154" fill="none" stroke="#000000" stroke-width="1.2" stroke-dasharray="6,4"/>
+<text x="248" y="727" font-size="10" font-style="italic">exceptions</text>
+<rect x="293.8" y="70" width="124.2" height="32" fill="#ffffff" stroke="#000000" stroke-width="1.2"/><text x="355.9" y="91.0" text-anchor="middle" font-size="14" font-weight="bold">SmartGrids</text>
+<rect x="468.0" y="63.0" width="133.0" height="46" fill="#ffffff" stroke="#000000" stroke-width="1.2"/><text x="534.5" y="76.0" text-anchor="middle" font-size="10" font-style="italic">interface</text><text x="534.5" y="98.0" text-anchor="middle" font-size="14" font-weight="bold">ISmartGrids</text>
+<rect x="311.5" y="160" width="88.9" height="46" fill="#ffffff" stroke="#000000" stroke-width="1.2"/><text x="355.9" y="173" text-anchor="middle" font-size="10" font-style="italic">abstract</text><text x="355.9" y="195.0" text-anchor="middle" font-size="14" font-weight="bold">Planta</text>
+<rect x="176.4" y="242" width="168.3" height="46" fill="#ffffff" stroke="#000000" stroke-width="1.2"/><text x="260.6" y="255" text-anchor="middle" font-size="10" font-style="italic">abstract</text><text x="260.6" y="277.0" text-anchor="middle" font-size="14" font-weight="bold">PlantaRenovable</text>
+<rect x="384.8" y="242" width="150.7" height="32" fill="#ffffff" stroke="#000000" stroke-width="1.2"/><text x="460.1" y="263.0" text-anchor="middle" font-size="14" font-weight="bold">PlantaTermica</text>
+<rect x="90" y="324" width="133.0" height="32" fill="#ffffff" stroke="#000000" stroke-width="1.2"/><text x="156.5" y="345.0" text-anchor="middle" font-size="14" font-weight="bold">PlantaSolar</text>
+<rect x="263.0" y="324" width="141.8" height="32" fill="#ffffff" stroke="#000000" stroke-width="1.2"/><text x="333.9" y="345.0" text-anchor="middle" font-size="14" font-weight="bold">PlantaEolica</text>
+<rect x="444.8" y="324" width="177.1" height="32" fill="#ffffff" stroke="#000000" stroke-width="1.2"/><text x="533.4" y="345.0" text-anchor="middle" font-size="14" font-weight="bold">PlantaHidraulica</text>
+<rect x="289.6" y="460" width="185.9" height="46" fill="#ffffff" stroke="#000000" stroke-width="1.2"/><text x="382.5" y="473" text-anchor="middle" font-size="10" font-style="italic">abstract</text><text x="382.5" y="495.0" text-anchor="middle" font-size="14" font-weight="bold">RegistroMonitoreo</text>
+<rect x="185.4" y="542" width="185.9" height="46" fill="#ffffff" stroke="#000000" stroke-width="1.2"/><text x="278.3" y="555" text-anchor="middle" font-size="10" font-style="italic">abstract</text><text x="278.3" y="577.0" text-anchor="middle" font-size="14" font-weight="bold">RegistroRenovable</text>
+<rect x="411.3" y="542" width="168.3" height="32" fill="#ffffff" stroke="#000000" stroke-width="1.2"/><text x="495.4" y="563.0" text-anchor="middle" font-size="14" font-weight="bold">RegistroTermica</text>
+<rect x="90" y="624" width="150.7" height="32" fill="#ffffff" stroke="#000000" stroke-width="1.2"/><text x="165.3" y="645.0" text-anchor="middle" font-size="14" font-weight="bold">RegistroSolar</text>
+<rect x="280.7" y="624" width="159.5" height="32" fill="#ffffff" stroke="#000000" stroke-width="1.2"/><text x="360.4" y="645.0" text-anchor="middle" font-size="14" font-weight="bold">RegistroEolica</text>
+<rect x="480.2" y="624" width="194.8" height="32" fill="#ffffff" stroke="#000000" stroke-width="1.2"/><text x="577.6" y="645.0" text-anchor="middle" font-size="14" font-weight="bold">RegistroHidraulica</text>
+<rect x="90" y="740" width="124.2" height="46" fill="#ffffff" stroke="#000000" stroke-width="1.2"/><text x="152.1" y="753" text-anchor="middle" font-size="10" font-style="italic">abstract</text><text x="152.1" y="775.0" text-anchor="middle" font-size="14" font-weight="bold">Utilidades</text>
+<rect x="260" y="736" width="247.7" height="32" fill="#ffffff" stroke="#000000" stroke-width="1.2"/><text x="383.9" y="757.0" text-anchor="middle" font-size="14" font-weight="bold">EntradaNoExisteException</text>
+<rect x="260" y="778" width="247.7" height="32" fill="#ffffff" stroke="#000000" stroke-width="1.2"/><text x="383.9" y="799.0" text-anchor="middle" font-size="14" font-weight="bold">EntradaRepetidaException</text>
+<rect x="260" y="820" width="238.9" height="32" fill="#ffffff" stroke="#000000" stroke-width="1.2"/><text x="379.4" y="841.0" text-anchor="middle" font-size="14" font-weight="bold">EstadoRepetidoException</text>
+<path d="M 90 928 L 136 928" fill="none" stroke="#000000" stroke-width="1.2" marker-end="url(#tri)"/>
+<text x="146" y="932" font-size="10">Herencia</text>
+<path d="M 226.8 928 L 272.8 928" fill="none" stroke="#000000" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#tri)"/>
+<text x="282.8" y="932" font-size="10">Realización</text>
+<path d="M 380.4 928 L 426.4 928" fill="none" stroke="#000000" stroke-width="1.2" marker-start="url(#diam)"/>
+<text x="436.4" y="932" font-size="10">Agregación</text>
+<path d="M 528.4 928 L 574.4 928" fill="none" stroke="#000000" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#arr)"/>
+<text x="584.4" y="932" font-size="10">Dependencia</text>
+</svg>

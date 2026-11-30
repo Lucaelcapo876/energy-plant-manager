@@ -1,0 +1,52 @@
+﻿=================================================================================
+ ESTRUCTURA DEL PROYECTO - SmartGrids
+=================================================================================
+
+
+ Lenguaje    : Java 24 (compliance / source / target = 24, release habilitado, sin
+               funciones preview). Compila sin errores ni advertencias.
+ Testeo      : JUnit 4 - SmartGridsTest.java (14 tests)
+
+
+1. CONTENIDO DE LA ENTREGA
+---------------------------------------------------------------------------------
+
+Que contiene:
+
+   - los 20 archivos .java del proyecto (código fuente completo),
+   - la documentación en PDF (diagrama de clases actualizado, IREP de cada TAD,
+     análisis de complejidad y explicación de las tecnologías Java utilizadas),
+   - ESTRUCTURA.txt (este archivo).
+
+
+2. ESTRUCTURA DE PAQUETES Y ARCHIVOS
+---------------------------------------------------------------------------------
+Trabajo_Practico_Programacion/
+|-- src/
+|   |-- ar/edu/ungs/prog2/smartgrids/        (paquete ar.edu.ungs.prog2.smartgrids)
+|   |   |-- ISmartGrids.java                 interfaz pública (provista por la cátedra, sin modificaciones)
+|   |   |-- SmartGrids.java                  clase principal: implementa ISmartGrids
+|   |   |-- Planta.java                      abstracta - planta genérica
+|   |   |-- PlantaRenovable.java             abstracta, extends Planta
+|   |   |-- PlantaSolar.java                 extends PlantaRenovable
+|   |   |-- PlantaEolica.java                extends PlantaRenovable
+|   |   |-- PlantaHidraulica.java            extends PlantaRenovable
+|   |   |-- PlantaTermica.java               extends Planta
+|   |   |-- RegistroMonitoreo.java           abstracta - registro de monitoreo genérico
+|   |   |-- RegistroRenovable.java           abstracta, extends RegistroMonitoreo
+|   |   |-- RegistroSolar.java               extends RegistroRenovable
+|   |   |-- RegistroEolica.java              extends RegistroRenovable
+|   |   |-- RegistroHidraulica.java          extends RegistroRenovable
+|   |   |-- RegistroTermica.java             extends RegistroMonitoreo
+|   |   |-- Utilidades.java                  abstracta - utilidades comunes (fechas, formato)
+|   |   |-- CodigoCliente.java               código cliente con datos (provisto por la cátedra, sin modificaciones)
+|   |   `-- SmartGridsTest.java              test JUnit 4 (provisto por la cátedra, sin modificaciones)
+|   `-- exceptions/                          (paquete exceptions)
+|       |-- EntradaNoExisteException.java    extends RuntimeException
+|       |-- EntradaRepetidaException.java    extends RuntimeException
+|       `-- EstadoRepetidoException.java     extends RuntimeException
+`-- docs/
+    |-- Programacion_II_TP1_Informe_Dragani_Lupino_Isas_COM5.pdf   documentación (31 páginas)
+    `-- ESTRUCTURA.txt                       este archivo
+
+
